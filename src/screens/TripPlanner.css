@@ -8,6 +8,7 @@
 
 .header {
   position: relative;
+  margin-bottom: 2rem;
 }
 
 .header .back-button {
@@ -15,7 +16,7 @@
   align-items: center;
   gap: 0.5rem;
   padding: 0.5rem 1rem;
-  margin-bottom: 1rem;
+  margin-bottom: 1.5rem;
   background: transparent;
   border: 1px solid #e5e7eb;
   border-radius: 8px;
@@ -31,12 +32,40 @@
   color: #111827;
 }
 
+.header-hero {
+  text-align: center;
+  padding: 2rem 1rem 2.5rem;
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+  border-radius: 16px;
+  margin-bottom: 1rem;
+  position: relative;
+}
+
+.header-hero-image {
+  width: 100%;
+  max-width: 400px;
+  height: 220px;
+  background: url('../assets/images/reisplanner.png') center/cover no-repeat;
+  margin: 0 auto 1.5rem;
+  display: block;
+  opacity: 0.95;
+  border-radius: 12px;
+}
+
 .header h1 {
   font-family: 'Inter', sans-serif;
   font-weight: 700;
   font-size: 24px;
   color: #333333;
-  margin-bottom: 2rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.header-subtitle {
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  color: #666666;
+  margin: 0;
+  line-height: 1.5;
 }
 
 .search-form {
@@ -238,6 +267,35 @@
   background: #f8fbff;
   border-radius: 12px;
   border: 1px solid #e8f1fc;
+}
+
+.onboarding-section {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #fff9f0 0%, #fef3e7 100%);
+  border-radius: 12px;
+  border: 1px solid #fde8cc;
+}
+
+.onboarding-image {
+  width: 100%;
+  max-width: 300px;
+  height: 180px;
+  background: url('../assets/images/onboarding.png') center/cover no-repeat;
+  margin: 0 auto 1rem;
+  display: block;
+  opacity: 0.95;
+  border-radius: 10px;
+}
+
+.onboarding-text {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  color: #666666;
+  margin: 0;
+  line-height: 1.6;
+  font-style: italic;
 }
 
 .section-header {
