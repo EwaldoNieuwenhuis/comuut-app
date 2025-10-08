@@ -1,7 +1,7 @@
 .trip-planner {
   max-width: 600px;
   margin: 0 auto;
-  padding: 2rem 0;
+  padding: 2rem 1.5rem;
   background: #ffffff;
   min-height: 100vh;
 }
@@ -9,7 +9,7 @@
 .header {
   position: relative;
   margin-bottom: 2rem;
-  padding: 0 1.5rem;
+  padding: 0;
 }
 
 .header-hero {
@@ -94,6 +94,7 @@
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
+  padding: 0 1.5rem;
 }
 
 .input-group {
