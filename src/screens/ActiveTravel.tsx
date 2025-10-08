@@ -261,6 +261,7 @@ export default function ActiveTravel() {
 
       {/* Route Samenvatting */}
       <div className="route-summary">
+        <div className="route-summary-hero"></div>
         <h1>Jouw reis naar {to || route.name}</h1>
         <div className="summary-grid">
           <div className="summary-item">

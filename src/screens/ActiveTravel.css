@@ -68,6 +68,29 @@
   border-radius: 16px;
   margin-bottom: 2rem;
   box-shadow: 0 4px 16px rgba(45, 100, 168, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+.route-summary-hero {
+  width: 100%;
+  max-width: 400px;
+  height: 200px;
+  background: url('../assets/images/live_monitor.png') center/cover no-repeat;
+  margin: 0 auto 1rem;
+  border-radius: 12px;
+  opacity: 0.95;
+  filter: brightness(1.1);
+}
+
+.route-summary-image {
+  width: 160px;
+  height: auto;
+  max-width: 100%;
+  margin: 0 auto;
+  display: block;
+  opacity: 0.95;
+  filter: brightness(1.1);
 }
 
 .route-summary h1 {

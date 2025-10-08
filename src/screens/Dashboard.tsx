@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { 
   Plus, MapPin, Clock, Users, Trash2, Eye, AlertCircle,
-  Calendar, Train, Activity, CheckCircle2
+  Calendar, Activity, CheckCircle2
 } from 'lucide-react';
 import { tripStorage } from '../utils/tripStorage';
 import type { Trip } from '../types/trip';
@@ -146,7 +146,7 @@ export default function Dashboard() {
       <div className="dashboard-header">
         <div className="header-content">
           <div className="header-title">
-            <Train size={64} className="header-icon" />
+            <div className="header-logo"></div>
             <div>
               <h1>{getGreeting()}, {userName}! 👋</h1>
               <p className="subtitle">{getContextMessage()}</p>
@@ -219,7 +219,7 @@ export default function Dashboard() {
       <div className="trips-container">
         {filteredTrips.length === 0 ? (
           <div className="empty-state">
-            <MapPin size={80} />
+            <div className="empty-state-image"></div>
             <h3>Geen reizen gevonden</h3>
             <p>
               {filter === 'all' 

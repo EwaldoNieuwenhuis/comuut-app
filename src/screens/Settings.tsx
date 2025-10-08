@@ -64,7 +64,11 @@ export default function Settings() {
         </button>
       </div>
 
-      <h1>Notificatie Instellingen</h1>
+      <div className="settings-hero">
+        <div className="settings-hero-image"></div>
+        <h1>Notificatie Instellingen</h1>
+        <p className="settings-subtitle">Beheer hoe en wanneer deelnemers worden geïnformeerd</p>
+      </div>
 
       {saved && (
         <div className="success-banner">

@@ -304,11 +304,13 @@ export default function TripPlanner() {
   return (
     <div className="trip-planner">
       <div className="header">
-        <button className="back-button" onClick={() => navigate('/')}>
-          <ArrowLeft size={20} />
-          <span>Terug naar Dashboard</span>
-        </button>
-        <h1>Welkom terug Ingrid</h1>
+        <div className="header-hero">
+          <button className="back-button-hero" onClick={() => navigate('/')}>
+            <ArrowLeft size={16} />
+            <span>Terug naar Dashboard</span>
+          </button>
+          <h1>🚂 Plan je reis</h1>
+        </div>
       </div>
 
       {/* Frequent Searches Section */}
@@ -339,6 +341,10 @@ export default function TripPlanner() {
       {/* Favorite Locations Section */}
       {!showResults && (
         <div className="favorite-locations">
+          <div className="onboarding-section">
+            <div className="onboarding-image"></div>
+            <p className="onboarding-text">Kies je bestemming en wij zorgen ervoor dat je op tijd aankomt</p>
+          </div>
           <div className="section-header">
             <Star size={18} />
             <h3>Favoriete locaties</h3>
