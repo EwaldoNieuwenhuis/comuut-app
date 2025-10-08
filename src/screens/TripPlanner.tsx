@@ -304,14 +304,12 @@ export default function TripPlanner() {
   return (
     <div className="trip-planner">
       <div className="header">
-        <button className="back-button" onClick={() => navigate('/')}>
-          <ArrowLeft size={20} />
-          <span>Terug naar Dashboard</span>
-        </button>
         <div className="header-hero">
-          <div className="header-hero-image"></div>
-          <h1>Welkom terug Ingrid</h1>
-          <p className="header-subtitle">Plan je volgende reis en blijf op de hoogte van vertragingen</p>
+          <button className="back-button-hero" onClick={() => navigate('/')}>
+            <ArrowLeft size={16} />
+            <span>Terug naar Dashboard</span>
+          </button>
+          <h1>🚂 Plan je reis</h1>
         </div>
       </div>
 
